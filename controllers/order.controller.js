@@ -3,6 +3,20 @@ const ORDER_STATUSES = require("../constants/orderStatus");
 
 function validator(body) {
   const errors = [];
+
+  if (!body) {
+    errors.push(
+      "customerName is required",
+      "vendorName is required",
+      "productName is required",
+      "deliveryAddress is required",
+      "quantity is required",
+      "unitPrice is required",
+    );
+
+    return errors;
+  }
+
   const {
     customerName,
     vendorName,

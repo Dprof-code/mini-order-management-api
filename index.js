@@ -2,7 +2,7 @@ require("dotenv").config();
 
 const express = require("express");
 const app = express();
-const PORT = process.env.APP_PORT || 8001;
+const PORT = process.env.APP_PORT || 8000;
 
 const orderRoutes = require("./routes/order.routes");
 
